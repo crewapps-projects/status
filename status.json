@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-11-28T22:19:27.462Z",
+  "checkedAt": "2026-11-28T22:25:33.199Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "incident": "Elevated error rates on subset of R2 requests",
       "page": "https://www.cloudflarestatus.com"
     },
     {
