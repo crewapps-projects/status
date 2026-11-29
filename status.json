@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-11-29T05:24:54.010Z",
+  "checkedAt": "2026-11-29T05:27:06.929Z",
   "overall": "degraded",
   "providers": [
     {
@@ -35,8 +35,8 @@
     {
       "provider": "elevenlabs",
       "name": "ElevenLabs",
-      "state": "unknown",
-      "since": "2026-11-29T05:24:54.010Z",
+      "state": "operational",
+      "since": "2026-11-29T05:27:06.929Z",
       "evidence": [],
       "incident": null,
       "page": "https://status.elevenlabs.io"
