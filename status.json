@@ -1,17 +1,15 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-02T05:08:21.055Z",
+  "checkedAt": "2026-12-02T05:12:25.540Z",
   "overall": "degraded",
   "providers": [
     {
       "provider": "anthropic",
       "name": "Anthropic",
-      "state": "degraded",
-      "since": "2026-12-02T03:57:48.884Z",
-      "evidence": [
-        "feed"
-      ],
-      "incident": "Delays in the arrival of purchased Claude credits",
+      "state": "operational",
+      "since": "2026-12-02T05:12:25.540Z",
+      "evidence": [],
+      "incident": null,
       "page": "https://status.claude.com"
     },
     {
@@ -72,15 +70,6 @@
     }
   ],
   "notices": [
-    {
-      "provider": "anthropic",
-      "features": [
-        "replies",
-        "builds"
-      ],
-      "text": "Anthropic reports a problem. Your messages are saved, and Crew will reply and carry on building when it's fixed. Nothing is charged while it waits.",
-      "since": "2026-12-02T03:57:48.884Z"
-    },
     {
       "provider": "cloudflare",
       "features": [
