@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-02T10:05:12.731Z",
+  "checkedAt": "2026-12-02T10:07:30.698Z",
   "overall": "degraded",
   "providers": [
     {
@@ -53,8 +53,8 @@
     {
       "provider": "firebase",
       "name": "Firebase",
-      "state": "unknown",
-      "since": "2026-12-02T10:05:12.731Z",
+      "state": "operational",
+      "since": "2026-12-02T10:07:30.698Z",
       "evidence": [],
       "incident": null,
       "page": "https://status.firebase.google.com"
