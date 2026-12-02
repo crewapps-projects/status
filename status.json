@@ -1,15 +1,17 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-02T03:45:42.567Z",
+  "checkedAt": "2026-12-02T03:57:48.884Z",
   "overall": "degraded",
   "providers": [
     {
       "provider": "anthropic",
       "name": "Anthropic",
-      "state": "operational",
-      "since": "2026-11-27T10:51:18.471Z",
-      "evidence": [],
-      "incident": null,
+      "state": "degraded",
+      "since": "2026-12-02T03:57:48.884Z",
+      "evidence": [
+        "feed"
+      ],
+      "incident": "Degraded performance on claude.ai and platform.claude.com",
       "page": "https://status.claude.com"
     },
     {
@@ -70,6 +72,15 @@
     }
   ],
   "notices": [
+    {
+      "provider": "anthropic",
+      "features": [
+        "replies",
+        "builds"
+      ],
+      "text": "Anthropic reports a problem. Your messages are saved, and Crew will reply and carry on building when it's fixed. Nothing is charged while it waits.",
+      "since": "2026-12-02T03:57:48.884Z"
+    },
     {
       "provider": "cloudflare",
       "features": [
