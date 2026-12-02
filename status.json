@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-02T04:28:02.175Z",
+  "checkedAt": "2026-12-02T04:38:07.615Z",
   "overall": "degraded",
   "providers": [
     {
@@ -11,7 +11,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Degraded performance on claude.ai and platform.claude.com",
+      "incident": "Delays in the arrival of purchased Claude credits",
       "page": "https://status.claude.com"
     },
     {
