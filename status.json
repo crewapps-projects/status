@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-03T21:17:12.827Z",
+  "checkedAt": "2026-12-03T21:19:16.438Z",
   "overall": "degraded",
   "providers": [
     {
@@ -26,8 +26,8 @@
     {
       "provider": "neon",
       "name": "Neon",
-      "state": "unknown",
-      "since": "2026-12-03T21:17:12.827Z",
+      "state": "operational",
+      "since": "2026-12-03T21:19:16.438Z",
       "evidence": [],
       "incident": null,
       "page": "https://neonstatus.com"
