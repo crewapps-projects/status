@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-04T22:27:25.565Z",
+  "checkedAt": "2026-12-04T22:41:33.630Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "incident": "Workers for Platforms deploy errors in Wrangler",
       "page": "https://www.cloudflarestatus.com"
     },
     {
