@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-04T15:38:33.238Z",
+  "checkedAt": "2026-12-04T15:44:39.437Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "R2 performance issues in Canada",
+      "incident": "Elevated R2 latency for North America region",
       "page": "https://www.cloudflarestatus.com"
     },
     {
