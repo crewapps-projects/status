@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-04T15:30:26.198Z",
+  "checkedAt": "2026-12-04T15:38:33.238Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "incident": "R2 performance issues in Canada",
       "page": "https://www.cloudflarestatus.com"
     },
     {
