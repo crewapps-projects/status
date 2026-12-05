@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-05T15:59:19.200Z",
+  "checkedAt": "2026-12-05T16:13:35.796Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Elevated R2 error rates in Dar es Salaam",
+      "incident": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
       "page": "https://www.cloudflarestatus.com"
     },
     {
