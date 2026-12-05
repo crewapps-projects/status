@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-05T20:58:45.963Z",
+  "checkedAt": "2026-12-05T21:29:08.220Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "incident": "Elevated R2 errors for buckets in Western North America",
       "page": "https://www.cloudflarestatus.com"
     },
     {
