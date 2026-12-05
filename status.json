@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-05T14:39:46.768Z",
+  "checkedAt": "2026-12-05T14:52:06.512Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Increased latency and errors for Workflows in WNAM",
+      "incident": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
       "page": "https://www.cloudflarestatus.com"
     },
     {
