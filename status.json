@@ -1,15 +1,17 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-07T07:09:09.029Z",
+  "checkedAt": "2026-12-07T07:31:42.835Z",
   "overall": "degraded",
   "providers": [
     {
       "provider": "anthropic",
       "name": "Anthropic",
-      "state": "operational",
-      "since": "2026-12-02T05:12:25.540Z",
-      "evidence": [],
-      "incident": null,
+      "state": "degraded",
+      "since": "2026-12-07T07:31:42.835Z",
+      "evidence": [
+        "feed"
+      ],
+      "incident": "Elevated errors for multiple models",
       "page": "https://status.claude.com"
     },
     {
@@ -70,6 +72,15 @@
     }
   ],
   "notices": [
+    {
+      "provider": "anthropic",
+      "features": [
+        "replies",
+        "builds"
+      ],
+      "text": "Anthropic reports a problem. Your messages are saved, and Crew will reply and carry on building when it's fixed. Nothing is charged while it waits.",
+      "since": "2026-12-07T07:31:42.835Z"
+    },
     {
       "provider": "cloudflare",
       "features": [
