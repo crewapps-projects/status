@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-07T18:04:19.193Z",
+  "checkedAt": "2026-12-07T18:20:49.871Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "incident": "Degraded R2 download performance in Western North America",
       "page": "https://www.cloudflarestatus.com"
     },
     {
