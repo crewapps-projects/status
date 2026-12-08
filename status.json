@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-08T10:14:52.175Z",
+  "checkedAt": "2026-12-08T10:17:08.684Z",
   "overall": "degraded",
   "providers": [
     {
@@ -62,8 +62,8 @@
     {
       "provider": "paystack",
       "name": "Paystack",
-      "state": "unknown",
-      "since": "2026-12-08T10:14:52.175Z",
+      "state": "operational",
+      "since": "2026-12-08T10:17:08.684Z",
       "evidence": [],
       "incident": null,
       "page": "https://status.paystack.com"
