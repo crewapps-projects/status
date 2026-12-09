@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-09T05:42:04.296Z",
+  "checkedAt": "2026-12-09T05:48:14.739Z",
   "overall": "degraded",
   "providers": [
     {
@@ -62,10 +62,12 @@
     {
       "provider": "paystack",
       "name": "Paystack",
-      "state": "operational",
-      "since": "2026-12-08T10:17:08.684Z",
-      "evidence": [],
-      "incident": null,
+      "state": "degraded",
+      "since": "2026-12-09T05:48:14.739Z",
+      "evidence": [
+        "feed"
+      ],
+      "incident": "Transactions / GHANA / Cards: partialoutage",
       "page": "https://status.paystack.com"
     }
   ],
@@ -79,6 +81,14 @@
       ],
       "text": "Cloudflare reports a problem. Cloudflare runs Crew and your sites, so some things may be slow or unreachable until it's fixed.",
       "since": "2026-11-14T23:41:52.691Z"
+    },
+    {
+      "provider": "paystack",
+      "features": [
+        "payments"
+      ],
+      "text": "Paystack reports a problem. Buying credits may fail until it's fixed. You are never charged twice.",
+      "since": "2026-12-09T05:48:14.739Z"
     }
   ]
 }
