@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-10T18:26:39.034Z",
+  "checkedAt": "2026-12-10T18:57:42.362Z",
   "overall": "degraded",
   "providers": [
     {
