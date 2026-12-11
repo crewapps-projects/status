@@ -1,17 +1,15 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-11T00:51:40.215Z",
+  "checkedAt": "2026-12-11T01:18:07.322Z",
   "overall": "degraded",
   "providers": [
     {
       "provider": "anthropic",
       "name": "Anthropic",
-      "state": "degraded",
-      "since": "2026-12-11T00:51:40.215Z",
-      "evidence": [
-        "feed"
-      ],
-      "incident": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+      "state": "operational",
+      "since": "2026-12-11T01:18:07.322Z",
+      "evidence": [],
+      "incident": null,
       "page": "https://status.claude.com"
     },
     {
@@ -72,15 +70,6 @@
     }
   ],
   "notices": [
-    {
-      "provider": "anthropic",
-      "features": [
-        "replies",
-        "builds"
-      ],
-      "text": "Anthropic reports a problem. Your messages are saved, and Crew will reply and carry on building when it's fixed. Nothing is charged while it waits.",
-      "since": "2026-12-11T00:51:40.215Z"
-    },
     {
       "provider": "cloudflare",
       "features": [
