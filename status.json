@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-11T16:16:45.511Z",
+  "checkedAt": "2026-12-11T16:22:57.707Z",
   "overall": "degraded",
   "providers": [
     {
@@ -20,7 +20,7 @@
       "evidence": [
         "feed"
       ],
-      "incident": "Elevated R2 error rates in Western North America region",
+      "incident": "Elevated R2 error rates in Eastern North America region",
       "page": "https://www.cloudflarestatus.com"
     },
     {
