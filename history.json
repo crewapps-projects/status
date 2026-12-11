@@ -217,9 +217,9 @@
     },
     {
       "day": "2026-12-11",
-      "ticks": 54,
+      "ticks": 69,
       "degradedMinutes": {
-        "cloudflare": 108,
+        "cloudflare": 138,
         "anthropic": 26
       }
     }
