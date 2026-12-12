@@ -1,6 +1,6 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-12T13:59:35.491Z",
+  "checkedAt": "2026-12-12T14:13:59.839Z",
   "overall": "degraded",
   "providers": [
     {
@@ -44,8 +44,8 @@
     {
       "provider": "github",
       "name": "GitHub",
-      "state": "operational",
-      "since": "2026-12-07T20:09:42.457Z",
+      "state": "unknown",
+      "since": "2026-12-12T14:13:59.839Z",
       "evidence": [],
       "incident": null,
       "page": "https://www.githubstatus.com"
