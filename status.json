@@ -1,7 +1,7 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-16T09:10:45.526Z",
-  "overall": "degraded",
+  "checkedAt": "2026-12-16T09:30:59.674Z",
+  "overall": "operational",
   "providers": [
     {
       "provider": "anthropic",
@@ -15,12 +15,10 @@
     {
       "provider": "cloudflare",
       "name": "Cloudflare",
-      "state": "degraded",
-      "since": "2026-12-16T08:10:06.833Z",
-      "evidence": [
-        "feed"
-      ],
-      "incident": "R2 performance issues in Chicago, Illinois",
+      "state": "operational",
+      "since": "2026-12-16T09:30:59.674Z",
+      "evidence": [],
+      "incident": null,
       "page": "https://www.cloudflarestatus.com"
     },
     {
@@ -69,16 +67,5 @@
       "page": "https://status.paystack.com"
     }
   ],
-  "notices": [
-    {
-      "provider": "cloudflare",
-      "features": [
-        "hosting",
-        "replies",
-        "builds"
-      ],
-      "text": "Cloudflare reports a problem. Cloudflare runs Crew and your sites, so some things may be slow or unreachable until it's fixed.",
-      "since": "2026-12-16T08:10:06.833Z"
-    }
-  ]
+  "notices": []
 }
