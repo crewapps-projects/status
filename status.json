@@ -1,17 +1,15 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-18T15:59:17.820Z",
-  "overall": "degraded",
+  "checkedAt": "2026-12-18T16:01:24.504Z",
+  "overall": "operational",
   "providers": [
     {
       "provider": "anthropic",
       "name": "Anthropic",
-      "state": "degraded",
-      "since": "2026-12-18T15:28:50.165Z",
-      "evidence": [
-        "feed"
-      ],
-      "incident": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+      "state": "operational",
+      "since": "2026-12-18T16:01:24.504Z",
+      "evidence": [],
+      "incident": null,
       "page": "https://status.claude.com"
     },
     {
@@ -69,15 +67,5 @@
       "page": "https://status.paystack.com"
     }
   ],
-  "notices": [
-    {
-      "provider": "anthropic",
-      "features": [
-        "replies",
-        "builds"
-      ],
-      "text": "Anthropic reports a problem. Your messages are saved, and Crew will reply and carry on building when it's fixed. Nothing is charged while it waits.",
-      "since": "2026-12-18T15:28:50.165Z"
-    }
-  ]
+  "notices": []
 }

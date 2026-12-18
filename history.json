@@ -265,7 +265,7 @@
     },
     {
       "day": "2026-12-18",
-      "ticks": 470,
+      "ticks": 471,
       "degradedMinutes": {
         "anthropic": 32
       }
