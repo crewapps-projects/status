@@ -277,7 +277,12 @@
     },
     {
       "day": "2026-12-20",
-      "ticks": 693,
+      "ticks": 703,
+      "degradedMinutes": {}
+    },
+    {
+      "day": "2026-12-21",
+      "ticks": 5,
       "degradedMinutes": {}
     }
   ]
