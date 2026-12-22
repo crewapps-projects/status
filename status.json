@@ -1,7 +1,7 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-22T17:19:01.433Z",
-  "overall": "operational",
+  "checkedAt": "2026-12-22T17:21:05.348Z",
+  "overall": "degraded",
   "providers": [
     {
       "provider": "anthropic",
@@ -33,10 +33,12 @@
     {
       "provider": "elevenlabs",
       "name": "ElevenLabs",
-      "state": "operational",
-      "since": "2026-11-29T05:27:06.929Z",
-      "evidence": [],
-      "incident": null,
+      "state": "degraded",
+      "since": "2026-12-22T17:21:05.348Z",
+      "evidence": [
+        "feed"
+      ],
+      "incident": "Intermittent high TTS latency",
       "page": "https://status.elevenlabs.io"
     },
     {
@@ -67,5 +69,14 @@
       "page": "https://status.paystack.com"
     }
   ],
-  "notices": []
+  "notices": [
+    {
+      "provider": "elevenlabs",
+      "features": [
+        "voice"
+      ],
+      "text": "ElevenLabs reports a problem. Crew's replies come as text, not voice, until it's fixed.",
+      "since": "2026-12-22T17:21:05.348Z"
+    }
+  ]
 }
