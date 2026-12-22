@@ -287,9 +287,9 @@
     },
     {
       "day": "2026-12-22",
-      "ticks": 536,
+      "ticks": 551,
       "degradedMinutes": {
-        "elevenlabs": 62
+        "elevenlabs": 92
       }
     }
   ]
