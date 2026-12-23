@@ -287,10 +287,15 @@
     },
     {
       "day": "2026-12-22",
-      "ticks": 695,
+      "ticks": 700,
       "degradedMinutes": {
         "elevenlabs": 168
       }
+    },
+    {
+      "day": "2026-12-23",
+      "ticks": 10,
+      "degradedMinutes": {}
     }
   ]
 }
