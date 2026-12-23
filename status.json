@@ -1,7 +1,7 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-23T18:06:34.701Z",
-  "overall": "operational",
+  "checkedAt": "2026-12-23T18:37:35.919Z",
+  "overall": "degraded",
   "providers": [
     {
       "provider": "anthropic",
@@ -60,12 +60,23 @@
     {
       "provider": "paystack",
       "name": "Paystack",
-      "state": "operational",
-      "since": "2026-12-10T05:05:40.049Z",
-      "evidence": [],
-      "incident": null,
+      "state": "degraded",
+      "since": "2026-12-23T18:37:35.919Z",
+      "evidence": [
+        "feed"
+      ],
+      "incident": "Transactions / GHANA / Mobile Money: degradedperformance",
       "page": "https://status.paystack.com"
     }
   ],
-  "notices": []
+  "notices": [
+    {
+      "provider": "paystack",
+      "features": [
+        "payments"
+      ],
+      "text": "Paystack reports a problem. Buying credits may fail until it's fixed. You are never charged twice.",
+      "since": "2026-12-23T18:37:35.919Z"
+    }
+  ]
 }
