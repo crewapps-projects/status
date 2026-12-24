@@ -1,7 +1,7 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2026-12-24T02:00:46.426Z",
-  "overall": "operational",
+  "checkedAt": "2026-12-24T02:17:06.844Z",
+  "overall": "degraded",
   "providers": [
     {
       "provider": "anthropic",
@@ -15,10 +15,12 @@
     {
       "provider": "cloudflare",
       "name": "Cloudflare",
-      "state": "operational",
-      "since": "2026-12-23T02:44:56.756Z",
-      "evidence": [],
-      "incident": null,
+      "state": "degraded",
+      "since": "2026-12-24T02:17:06.844Z",
+      "evidence": [
+        "feed"
+      ],
+      "incident": "Elevated errors when creating Workers with static assets",
       "page": "https://www.cloudflarestatus.com"
     },
     {
@@ -67,5 +69,16 @@
       "page": "https://status.paystack.com"
     }
   ],
-  "notices": []
+  "notices": [
+    {
+      "provider": "cloudflare",
+      "features": [
+        "hosting",
+        "replies",
+        "builds"
+      ],
+      "text": "Cloudflare reports a problem. Cloudflare runs Crew and your sites, so some things may be slow or unreachable until it's fixed.",
+      "since": "2026-12-24T02:17:06.844Z"
+    }
+  ]
 }
