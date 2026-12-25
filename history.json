@@ -302,10 +302,15 @@
     },
     {
       "day": "2026-12-24",
-      "ticks": 692,
+      "ticks": 699,
       "degradedMinutes": {
         "cloudflare": 20
       }
+    },
+    {
+      "day": "2026-12-25",
+      "ticks": 8,
+      "degradedMinutes": {}
     }
   ]
 }
