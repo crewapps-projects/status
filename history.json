@@ -348,6 +348,11 @@
       "degradedMinutes": {
         "cloudflare": 392
       }
+    },
+    {
+      "day": "2027-01-02",
+      "ticks": 1,
+      "degradedMinutes": {}
     }
   ]
 }

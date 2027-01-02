@@ -1,7 +1,7 @@
 {
   "schema": "crew.status@1",
-  "checkedAt": "2027-01-01T23:59:37.904Z",
-  "overall": "degraded",
+  "checkedAt": "2027-01-02T00:01:51.099Z",
+  "overall": "operational",
   "providers": [
     {
       "provider": "anthropic",
@@ -15,12 +15,10 @@
     {
       "provider": "cloudflare",
       "name": "Cloudflare",
-      "state": "degraded",
-      "since": "2027-01-01T17:14:44.953Z",
-      "evidence": [
-        "feed"
-      ],
-      "incident": "Elevated R2 Latency",
+      "state": "operational",
+      "since": "2027-01-02T00:01:51.099Z",
+      "evidence": [],
+      "incident": null,
       "page": "https://www.cloudflarestatus.com"
     },
     {
@@ -69,16 +67,5 @@
       "page": "https://status.paystack.com"
     }
   ],
-  "notices": [
-    {
-      "provider": "cloudflare",
-      "features": [
-        "hosting",
-        "replies",
-        "builds"
-      ],
-      "text": "Cloudflare reports a problem. Cloudflare runs Crew and your sites, so some things may be slow or unreachable until it's fixed.",
-      "since": "2027-01-01T17:14:44.953Z"
-    }
-  ]
+  "notices": []
 }
